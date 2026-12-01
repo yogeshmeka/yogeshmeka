@@ -1,12 +1,16 @@
 <div align="center">
 
-[![capsule-render](https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:1F6FEB&height=140&section=header&text=Yogesh%20Meka&desc=Data%20Analyst%20%7C%20SQL,%20Python%20and%20BI%20%7C%20Applied%20RAG%20and%20LLM%20Systems&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&descAlignY=60&descSize=16)](https://github.com/yogeshmeka)
+[![header](https://capsule-render.vercel.app/api?type=waving&color=0:FDF6EC,50:F2E4D4,100:D6EDE3&height=130&section=header&text=YOGESH%20MEKA&fontSize=46&fontColor=22333B&animation=fadeIn&fontAlignY=40)](https://github.com/yogeshmeka)
+
+### Data Analyst &nbsp;|&nbsp; SQL, Python and BI &nbsp;|&nbsp; Applied RAG and LLM Systems
+
+**Analytics that drive decisions** &nbsp;&middot;&nbsp; **Pipelines that stay clean** &nbsp;&middot;&nbsp; **AI systems people actually use**
 
 M.S. Data Science, University of North Texas (GPA 4.0) &nbsp;&middot;&nbsp; AWS Certified Solutions Architect, Associate &nbsp;&middot;&nbsp; Denton, TX
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yogesh-meka-71b1191b3/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogeshmeka.99@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=yogeshmeka&color=0d1117&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/yogeshmeka)
+[![Profile Views](https://komarev.com/ghpvc/?username=yogeshmeka&color=6C9A8B&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/yogeshmeka)
 
 </div>
 
@@ -19,6 +23,14 @@ Data Science Analyst at **SportsExcitement LLC**, where I co-lead the data analy
 Before my master's I spent two years at **Virtusa**, first building backend APIs on a Citibank banking platform, then as a data analyst on the Google Ads policy and content curation account.
 
 I work end to end: ingestion and data quality, through SQL and Python analysis, to the dashboard or retrieval system people actually use.
+
+<div align="center">
+
+![RAG](https://img.shields.io/badge/Company--wide%20RAG%20assistant-30%20daily%20users-6C9A8B?style=for-the-badge)
+![Pipelines](https://img.shields.io/badge/Data%20pipelines-100K%2B%20records-C08552?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Reporting%20automation-45%20min%20to%202%20min-7D6B91?style=for-the-badge)
+
+</div>
 
 ---
 
@@ -101,13 +113,11 @@ I work end to end: ingestion and data quality, through SQL and Python analysis, 
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=yogeshmeka&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshmeka&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58A6FF)
+### Open to data analyst and analytics roles
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=yogeshmeka&theme=github-dark&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=ffffff)
+[![Email](https://img.shields.io/badge/yogeshmeka.99@gmail.com-6C9A8B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogeshmeka.99@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-52616B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yogesh-meka-71b1191b3/)
 
-Open to data analyst and analytics roles. &nbsp;[yogeshmeka.99@gmail.com](mailto:yogeshmeka.99@gmail.com)
-
-[![capsule-render](https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:58A6FF&height=90&section=footer)](https://github.com/yogeshmeka)
+[![footer](https://capsule-render.vercel.app/api?type=waving&color=0:D6EDE3,50:F2E4D4,100:FDF6EC&height=110&section=footer)](https://github.com/yogeshmeka)
 
 </div>
