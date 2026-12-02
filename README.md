@@ -41,11 +41,12 @@ I work end to end: ingestion and data quality, through SQL and Python analysis, 
 | **[Multimodal RAG, Local](https://github.com/yogeshmeka/multimodal-rag-local)** | Offline retrieval across text, tables and images inside PDFs. No API key, no data leaves the machine. Hybrid BM25 and vector search. | Python, LangChain, ChromaDB, Ollama |
 | **[Company RAG Pipeline](https://github.com/yogeshmeka/Company-RAG-demo-RAG-pipeline)** | Private question answering over company documents, running fully local for cost and privacy. | Python, LangChain, ChromaDB, Ollama |
 | **[LLAMA AI Agent](https://github.com/yogeshmeka/LLAMA-AI-Agent)** | Offline chatbot running a local LLaMA .gguf model in a notebook. | Python, llama-cpp-python |
+| **[Social Media and Mental Health](https://github.com/yogeshmeka/social-media-mental-health-prediction)** | Across 481 survey responses, counselling need rises from 11.8% of light users to 74.1% of heavy users. Classifier reaches 84.5% accuracy against a 54.7% baseline. | Python, scikit-learn, Tableau |
 | **[PedalProof](https://github.com/yogeshmeka/PEDALProof-Bicycle_Accident_CloudStorage)** | Cloud data engineering over 500,000+ US bicycle crash records, validated at raw, staging and analysis layers. | GCP, BigQuery, PySpark, Hive |
 | **[Hospital Management Database](https://github.com/yogeshmeka/HospitalManagement-relational-database-project)** | Relational database for hospital operations: ER modeling, business rules, constraint triggers, query suite. | SQL |
 | **[Alzheimer's Disease Detection](https://github.com/yogeshmeka/Alzheimer_s_Disease_and_Healthy_Aging_Project)** | Early detection from CDC BRFSS cognitive health indicators, comparing SVM, KNN and Random Forest. | Python, scikit-learn |
-| **[TCR ML Project](https://github.com/yogeshmeka/TCR-ML-PROJECT)** | Machine learning suite covering fraud detection, price prediction and quality classification. | Python, scikit-learn |
-| **[World Happiness Analysis](https://github.com/yogeshmeka/World-Happiness-Analysis-Dashboard)** | Visual analysis of the drivers behind global happiness scores. | Python, Jupyter |
+| **[TCR ML Project](https://github.com/yogeshmeka/TCR-ML-PROJECT)** | Fraud detection, gold price regression and wine quality classification, each reported against its baseline. | Python, scikit-learn, XGBoost |
+| **[World Happiness Analysis](https://github.com/yogeshmeka/World-Happiness-Analysis-Dashboard)** | Six factors explain 69.4% of the variation in national happiness across 170 countries. | Python, pandas, Jupyter |
 
 ---
 
